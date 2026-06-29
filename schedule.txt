@@ -1,0 +1,7 @@
+Monday: 9:00 AM Chemistry, 11:00 AM Mathematics, 2:00 PM Physics Lab
+Tuesday: 10:00 AM English, 1:00 PM Computer Science
+Wednesday: No classes
+Thursday: 9:00 AM Chemistry, 11:00 AM Mathematics
+Friday: 10:00 AM English, 2:00 PM Physics Lab
+Saturday: No classes
+Sunday: No classes
