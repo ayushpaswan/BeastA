@@ -187,7 +187,7 @@ DOWNLOADS_PATH = os.path.join(os.path.expanduser("~"), "Downloads")
 # ---------- SETUP ----------
 recognizer = sr.Recognizer()
 
-# Map voice commands to apps installed on most Windows PCs.
+# Map voice commands to apps installed on most Windows PCs...
 # Note: store apps (Spotify, WhatsApp, Zoom, Camera) depend on what's actually
 # installed on your PC. If one doesn't open, tell me and I'll fix the command.
 APPS = {
